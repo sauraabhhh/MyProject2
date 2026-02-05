@@ -1,0 +1,92 @@
+<template>
+   <!--  <lightning-card title="Edit Account" icon-name="standard:account">
+        <lightning-record-edit-form object-api-name="Account" onsuccess={saveRecord} record-id="001dL00000wmOugQAE">
+            <lightning-input-field field-name="Name"></lightning-input-field>
+            <lightning-input-field field-name="Phone"></lightning-input-field>
+            <lightning-button type="button" label="reset" onclick={resetRecord}></lightning-button>
+            <lightning-button type="submit" label="save"></lightning-button>
+        </lightning-record-edit-form>
+    </lightning-card>
+ -->
+   <!--  <lightning-card title="Account details">
+        <lightning-record-view-form object-api-name="Account" record-id="001dL00000wmOugQAE">
+            <lightning-output-field field-name="Name"></lightning-output-field>
+            <lightning-output-field field-name="Phone"></lightning-output-field>
+        </lightning-record-view-form>
+    </lightning-card>
+
+    <lightning-card title="Create Account" icon-name="standard:account">
+        <lightning-record-edit-form object-api-name="Account" onsubmit={saveRecord}>
+            <lightning-input-field field-name="Name"></lightning-input-field>
+            <lightning-input-field field-name="Phone"></lightning-input-field>
+            <lightning-button type="submit" label="save"></lightning-button>
+        </lightning-record-edit-form>
+    </lightning-card> -->
+
+    <!-- <lightning-card title="Account">
+        <lightning-record-form object-api-name="Account" mode="readonly" record-id={recordId} fields={fields}>
+        </lightning-record-form>
+    </lightning-card> -->
+<!-- 
+    <lightning-card title="Accounts" icon-name="standard:account">
+        <b>Account name: {showData}</b>
+        <template for:each={resultRecord.data} for:item="acc">
+            <p key={acc.id}><b>Name: </b>{acc.Name}</p>
+            <p key={acc.id}><b>Phone: </b>{acc.Phone}</p>
+            <p key={acc.id}><b>Industry: </b>{acc.Industry}</p>
+            <p key={acc.id}><b>Rating: </b>{acc.Rating}</p>
+        </template>
+        <b> table below</b>
+        <lightning-datatable data={records.data} columns={columns} key-field="id"></lightning-datatable>
+    </lightning-card> -->
+
+ <!--    <lightning-card title="Create a contact" icon-name="standard:contact">
+        <lightning-input type="text" label="Last Name" onchange={onChangeName}></lightning-input>
+        <lightning-input type="Phone" label="Phone" onchange={onChangePho}></lightning-input>
+        <lightning-input type="date" label="Close Date" onchange={onChangeDate}></lightning-input>
+        <lightning-input type="text" label="Stage" onchange={onChangeStage}></lightning-input>
+        <lightning-button type="button" label="click" onclick={hello}></lightning-button>
+    </lightning-card>
+    <lightning-card title="Account details">
+        <template lwc:if={newData} for:each={newdata} for:item="data" >
+            <p key={data.Id}><b>account name:</b> {data.Name}</p>
+        </template>
+
+        <template lwc:elseif={newError}>
+            <p>{newError}</p>
+        </template>
+
+        <template lwc:else>
+            <p>{er} {showData}</p>
+        </template>
+    </lightning-card> -->
+   <!--  <lightning-card title="Account details">
+        <b>boiss</b>
+        <template for:each={hot} for:item="it">
+            <p key={it.id}>{it.Name}</p>
+        </template>
+    </lightning-card> -->
+
+ <!--    <Lightning-card title="Create new account">
+        <lightning-input label='account Name' onchange={getName} ></lightning-input>
+        <lightning-input label="phone" onchange={getPhone}></lightning-input>
+        <lightning-button label='save'></lightning-button>
+    </Lightning-card> -->
+
+  <!--   <lightning-card title="Edit account">
+        <lightning-input label="Phone" onchange={getAccPho} value={Phone} read-only="true"></lightning-input>
+        <lightning-button onclick={del} label="delete"></lightning-button>
+    </lightning-card>
+ -->
+   <!--  <lightning-card title="Create an account" icon-name="standard:account">
+        <lightning-input label="Account Name" onchange={getName}></lightning-input>
+        <lightning-button label="save" onclick={save}></lightning-button>
+    </lightning-card> -->
+
+ <!--    <lightning-card title="create">
+       
+    </lightning-card> -->
+    <lightning-card  title="contact details">
+        <b>lastName :{lastName}</b>
+    </lightning-card>
+</template>

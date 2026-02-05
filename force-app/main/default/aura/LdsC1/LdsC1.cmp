@@ -1,0 +1,131 @@
+<aura:component implements="flexipage:availableForAllPageTypes,force:appHostable,force:hasRecordId,force:lightningQuickActionWithoutHeader" access="global">
+   <!--  <aura:attribute name="var" type="String[]" default="['Phone','LastName','FirstName']" />
+    <aura:attribute name="con" type="Object"/>
+     <lightning:card>
+        <lightning:layout>
+            <lightning:layoutItem padding="around-medium" size="3">
+                <lightning:recordViewForm recordId="003dL0000076pTSQAY" objectApiName="Contact">
+                    <lightning:outputField variant="standard" fieldName="FirstName"/>
+                    <lightning:outputField variant="standard" fieldName="LastName"/>
+                    <lightning:outputField variant="standard" fieldName="Phone"/>
+                    <lightning:outputField variant="standard" fieldName="Fax"/>
+                    <lightning:outputField variant="label-hidden" fieldName="Email"/>
+                </lightning:recordViewForm>
+            </lightning:layoutItem>
+            <lightning:layoutItem padding="around-medium" size="3">
+                <lightning:recordEditForm recordId="003dL000008n2YlQAI" objectApiName="Contact" onload="{!c.initialise}">
+                    <lightning:inputField variant="standard" fieldName="FirstName" aura:id="first"/>
+                    <lightning:inputField variant="standard" fieldName="LastName" />
+                    <lightning:outputField variant="standard" fieldName="Phone"/>
+                    <lightning:inputField variant="standard" fieldName="Fax"/>
+                    <lightning:inputField variant="label-hidden" fieldName="Email"/>
+                    <lightning:button type="submit" onclick=""/>
+                </lightning:recordEditForm>
+            </lightning:layoutItem>
+                <lightning:layoutItem size="4" padding="around-medium">
+                    <lightning:recordForm objectApiName="Contact" mode="view" recordId="{!v.recordId}" fields="{!v.var}">
+                    </lightning:recordForm>
+                </lightning:layoutItem>
+                <lightning:layoutItem size="4" padding="around-medium">
+                    <lightning:recordForm objectApiName="Contact" mode="edit" recordId="{!v.recordId}" fields="{!v.var}">
+                    </lightning:recordForm>
+                </lightning:layoutItem>
+                <lightning:layoutItem size="4">
+                    <lightning:recordForm columns="2" objectApiName="Contact" mode="readonly" recordId="{!v.recordId}" fields="{!v.var}">
+                    </lightning:recordForm>
+                </lightning:layoutItem>
+        </lightning:layout>
+    </lightning:card> 
+    <lightning:card>
+        <lightning:layout>
+            <lightning:layoutItem size="6" padding="around-medium">
+                <lightning:recordForm  objectApiName="Contact" mode="readonly" fields="{!v.var}" recordId="003dL0000076pTSQAY"/>
+            </lightning:layoutItem>
+            <lightning:layoutItem size="6" padding="around-medium">
+                <lightning:recordViewForm objectApiName="Contact" recordId="003dL0000076pTSQAY">
+                    <lightning:outputField fieldName="FirstName"/>
+                    <lightning:outputField fieldName="LastName"/>
+                    <lightning:outputField fieldName="Email"/>
+                </lightning:recordViewForm>
+            </lightning:layoutItem>
+        </lightning:layout>
+    </lightning:card>
+    <aura:handler name="recordHandler" value="{!v.con}" action="{!c.handleRecord}"/>
+    <lightning:card>
+        <lightning:layout>
+            <lightning:layoutItem size="6" padding="around-medium">
+                <force:recordData aura:id="P" fields="{!v.var}" recordId="003dL0000076pTSQAY" targetFields="{!v.con}" recordUpdated="{!c.ifLoaded}"/>
+                <lightning:formattedText title="first" value="{!v.con.FirstName}"/>
+            </lightning:layoutItem>
+            <lightning:layoutItem size="6" padding="around-medium">
+                <force:recordData fields="{!v.var}" recordId="003dL0000076pTSQAY" targetFields="{!v.con}"/>
+                <lightning:formattedText title="first" value="{!v.con.LastName}"/>
+            </lightning:layoutItem>
+        </lightning:layout>
+    </lightning:card>
+
+    <lightning:card>
+        <lightning:layout>
+            <lightning:layoutItem size="6" padding="around-medium">
+                <lightning:recordEditForm objectApiName="Contact" onsubmit="{!c.submit}" recordId="003dL0000076pTSQAY">
+                    <lightning:inputField fieldName="FirstName" variant="label-stacked" aura:id="ip1"/>
+                    <lightning:inputField fieldName="Phone" aura:id="ip1"/>
+                    <lightning:button type="submit" label="submit"/>
+                    <lightning:button type="reset" label="reset" onclick="{!c.reset}"/>
+                </lightning:recordEditForm>
+            </lightning:layoutItem>
+            <lightning:layoutItem>
+                <lightning:recordForm mode="edit" objectApiName="Contact" recordId="003dL0000076pTSQAY" fields="{!v.var}" onsubmit="{!c.onSubmit}"/>
+            </lightning:layoutItem>
+        </lightning:layout>
+    </lightning:card>
+    <aura:attribute name="cont" type="Object"/>
+    <lightning:card>
+        <force:recordData aura:id="editRecord" recordId="003dL0000076pTSQAY" fields="{!v.var}" mode="EDIT" targetFields="{!v.cont}" recordUpdated="{!c.onUpdate}"/>
+        <lightning:input label="First name" value="{!v.cont.FirstName}"/>
+        <lightning:button type="button" label="submit" onclick="{!c.edit}"/>
+    </lightning:card>
+
+    <aura:attribute name="fields" type="String[]" default="['LastName','FirstName','Phone']"/>
+    <aura:attribute name="conObject" type="Object"/>
+    <lightning:card title="new">
+        <lightning:layout>
+            <lightning:layoutItem size="6" padding="around-medium">
+                <force:recordData aura:id="display" recordId="003dL0000076pTSQAY" fields="{!v.fields}" recordUpdated="{!c.loadData}" targetFields="{!v.conObject}"/> 
+                <lightning:input label="FirstName" placeholder="{!v.conObject.FirstName}"/>
+                <lightning:formattedText value="{!v.conObject.FirstName}"/>
+                <b>{!v.conObject.FirstName} helo </b>
+                <lightning:button label="Submit" onclick="{!c.onSubmitButton}"/>
+            </lightning:layoutItem>
+        </lightning:layout>
+    </lightning:card>  -->
+    <aura:attribute name="fields" type="String[]" default="['LastName','FirstName','Phone','Id']"/>
+    <aura:attribute name="conObject" type="Object"/>
+    <aura:attribute name="con" type="Object"/>
+   <!--  <aura:handler name="init" action="{!c.initialise}" value="{!this}"/> -->
+    <lightning:card>
+        <lightning:layout>
+           <!--  <lightning:layoutItem size="6">
+                <lightning:recordForm layoutType="Compact" objectApiName="Contact" mode="edit" onsubmit="{!c.onsubmit}" onerror="{!c.onerror}"/>
+            </lightning:layoutItem>
+            <lightning:layoutItem size="6">
+                <lightning:recordEditForm objectApiName="Contact" onsubmit="{!c.onsubmit}">
+                    <lightning:inputField fieldName="LastName"/>
+                    <lightning:button label="save" type="submit"/>
+                </lightning:recordEditForm>
+            </lightning:layoutItem> -->
+
+            <!-- <force:recordData mode="EDIT" fields="{!v.fields}" targetFields="{!v.conObject}" aura:id="record" targetRecord="{!v.con}"/>
+            <lightning:input label="Last Name" value="{!v.conObject.LastName}"/>
+            <lightning:button label="save" onclick="{!c.saveRecord}"/> -->
+        </lightning:layout>
+    </lightning:card>
+    <lightning:card>
+        <!-- <force:recordData recordId="003dL00000P2VaoQAF" fields="{!v.fields}" recordUpdated="{!c.removed}" aura:id="del" targetFields="{!v.conObject}" targetRecord="{!v.con}" />
+        <lightning:button label="delete" onclick="{!c.deletion}"/> -->
+
+        <force:recordData aura:id="editRecord" fields="{!v.fields}" mode="EDIT" targetFields="{!v.conObject}"  targetRecord="{!v.con}" recordId="003dL00000QGknCQAT" recordUpdated="{!c.onEvent}"/>
+        <lightning:input label="Last Name" value="{!v.conObject.LastName}"/>
+        <lightning:button label="Save" onclick="{!c.editRecord}"/>
+    </lightning:card>
+</aura:component>

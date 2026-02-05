@@ -1,0 +1,10 @@
+<aura:component controller="ApplicationEventHandler">
+    <aura:attribute type="String[]" name="colm"/>
+    <aura:attribute type="List" name="data"/>
+    <aura:handler name="init" value="{!this}" action="{!c.initial}"/>
+    <aura:handler event="c:EventApplicationEvent" action="{!c.details}"/>
+    <aura:handler event="c:EventApplicationOnClear" action="{!c.clear}"/>
+    <lightning:card title="Searched Account">
+        <lightning:datatable data="{!v.data}" columns="{!v.colm}" keyField="id"/>
+    </lightning:card>
+</aura:component>

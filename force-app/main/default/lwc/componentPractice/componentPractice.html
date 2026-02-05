@@ -1,0 +1,36 @@
+<!--
+  @description       : 
+  @author            : ChangeMeIn@UserSettingsUnder.SFDoc
+  @group             : 
+  @last modified on  : 12-12-2025
+  @last modified by  : ChangeMeIn@UserSettingsUnder.SFDoc
+-->
+<template>
+  <lightning-card title="Create Book">
+    <lightning-input label="Book Name" onchange={onValueChange}></lightning-input>
+    <lightning-button label="Create" type="submit" onclick={onCreate}></lightning-button>
+  </lightning-card>
+
+  <lightning-card title="Edit Book">
+    <lightning-input label="Book Name" onchange={onValueChange}></lightning-input>
+    <lightning-button label="Edit" type="submit" onclick={onEdit}></lightning-button>
+  </lightning-card>
+
+
+  <lightning-card title="Get Book">
+    <template if:true={booked}>
+        <h1>{booked}</h1>
+    </template>
+    <template if:false={booked}>
+        <p>Show Message is false</p>
+    </template>
+  </lightning-card>
+
+  <lightning-card title="delete record">
+     <lightning-input label="Book id" onchange={onValueChange}></lightning-input>
+    <lightning-button label="DELETE" onclick={onDelete}></lightning-button>
+  </lightning-card>
+
+  <lightning-button label="cacel" type="submit" onclick={cancelEvent}></lightning-button>
+  <c-lwc-child></c-lwc-child>
+</template>

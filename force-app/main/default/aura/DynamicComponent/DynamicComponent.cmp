@@ -1,0 +1,11 @@
+<aura:component>
+    <aura:attribute name="var" type="boolean" default="true"/>
+    <aura:attribute name="var1" type="boolean" default="true"/>
+    <lightning:card>
+        <lightning:button label="Click here" onclick="{!c.getEvents}" variant="brand"/>
+        <p>
+            {!v.body}
+        </p>
+        <lightning:datatable/>
+    </lightning:card>
+</aura:component>

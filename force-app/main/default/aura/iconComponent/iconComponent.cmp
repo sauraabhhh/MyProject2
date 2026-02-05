@@ -1,0 +1,8 @@
+<aura:component>
+    <aura:registerEvent name="cartOnClick" type="c:CartEvent"/>
+    <aura:method name="cartLabel" action="{!c.assignLabel}">
+        <aura:attribute name="label" type="Integer"/>
+    </aura:method> 
+    <aura:attribute name="cart" type="Integer"/>
+    <lightning:button label="{!v.cart==0?'0':v.cart}" iconName="utility:cart" onclick="{!c.showCart}"/>
+</aura:component>

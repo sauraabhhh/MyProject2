@@ -1,0 +1,52 @@
+<!--
+  @description       : 
+  @author            : ChangeMeIn@UserSettingsUnder.SFDoc
+  @group             : 
+  @last modified on  : 02-03-2026
+  @last modified by  : ChangeMeIn@UserSettingsUnder.SFDoc
+-->
+<template>
+   <!--  <lightning-layout>
+        <lightning-layout-item>
+             <lightning-card title="child component">
+        <lightning-button label="send data to parent" onclick={onSend} name="sendbutton"></lightning-button>
+                <lightning-input label="Last Name" type="text" onchange={perform}></lightning-input>
+                 <lightning-button label="change" onclick={perform}></lightning-button>
+            </lightning-card>
+        </lightning-layout-item>
+        <lightning-layout-item>
+            <lightning-card title="reactivity">
+                <p>Change : {name.FirstName}</p>
+            </lightning-card>
+        </lightning-layout-item>
+    </lightning-layout> -->
+
+
+
+
+<!--     <lightning-card title={testvar}>
+        <lightning-button label="child button" onclick={sendData}></lightning-button>
+        </br>
+        <lightning-formatted-text value={value}></lightning-formatted-text>
+    </lightning-card>
+
+
+    <lightning-card title="Parab">
+        <lightning-formatted-text value={trackName}></lightning-formatted-text>
+    </lightning-card>
+
+
+    <lightning-card title="Display text">
+        <lightning-formatted-text value={checkLds}></lightning-formatted-text>
+    </br>
+        <lightning-button label="lds button" onclick={handleLds}></lightning-button>
+    </lightning-card> -->
+
+    <lightning-card title="Child component">
+        <h1>Account Name :{recordName}</h1>
+        <!--  <h1>SAURABH PARAB</h1> -->
+        <!--   <lightning-button label="Fire Event" onclick={onEventFire}></lightning-button> -->
+        <lightning-button label="Update Button" onclick={updateRecordEvent}></lightning-button>
+        <h1>Count: {count}</h1>
+    </lightning-card>
+</template>

@@ -1,0 +1,5 @@
+<aura:interface description="Interface template">
+  <aura:method name="showMethod" action="{!c.show}">
+    <aura:attribute name="field" type="String"/>
+  </aura:method>
+</aura:interface>

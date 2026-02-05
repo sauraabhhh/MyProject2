@@ -1,0 +1,21 @@
+<aura:component>
+    <aura:attribute name="var1" type="Object"/>
+    <aura:attribute name="var2" type="Contact"/>
+    <aura:attribute name="var3" type="Object"/>
+    <aura:attribute name="fields" type="String[]" default="['LastName','FirstName','Email']"/>
+    <aura:handler name="init" value="{!this}" action="{!c.initi}"/>
+    <force:recordData aura:id="lds" targetFields="{!v.var1}" targetRecord="{!v.var2}" fields="{!v.fields}"/>
+    <lightning:card iconName="standard:contact" title="Create contact">
+        <lightning:input name="fname" value="{!v.var1.FirstName}" label="First Name"/>
+        <lightning:input name="lname" value="{!v.var1.LastName}" label="Last Name"/>
+        <lightning:input name="email" value="{!v.var1.Email}" label="Email"/>
+        <lightning:button label="Submit" onclick="{!c.save}"/> 
+    </lightning:card>
+    <lightning:card iconName="standard:contact" title="contact details">
+        <lightning:input  value="{!v.var3.FirstName}" label="First Name" readonly="true" aura:id="fname"/>
+        <lightning:input  label="Last Name" readonly="true" aura:id="lname"/>
+        <lightning:input  label="Email" readonly="true" aura:id="email"/>
+        <lightning:input  label="Phone" readonly="true" aura:id="Phone"/>
+       
+    </lightning:card>
+</aura:component>

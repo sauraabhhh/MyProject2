@@ -1,0 +1,44 @@
+<!--
+  @description       : 
+  @author            : ChangeMeIn@UserSettingsUnder.SFDoc
+  @group             : 
+  @last modified on  : 01-27-2026
+  @last modified by  : ChangeMeIn@UserSettingsUnder.SFDoc
+-->
+<template>
+   <!--  <lightning-card>
+        {displayVolume}
+    </lightning-card>
+    <c-lwc-child onvoldown={display} onvolup={display} volume={vol}></c-lwc-child> -->
+ <!--    <lightning-card>
+        <lightning-button label="increase" icon-name="utility:volume_high" onclick={increased} ></lightning-button>
+        <lightning-button label="decrease" icon-name="utility:volume_low" onclick={decreased} ></lightning-button>
+    </lightning-card>
+    <c-lwc-child volume={vol}></c-lwc-child> -->
+   <!--  <lightning-card>
+        <p>hello: {data}</p>
+        <c-lwc-child onclear={clear} onsend={send}></c-lwc-child>
+    </lightning-card> -->
+
+    <!-- <lightning-card title="my contacts">
+        <c-lightning-refresh></c-lightning-refresh>
+        <c-lwc-child recordid={recordId}></c-lwc-child>
+    </lightning-card> -->
+
+
+  <!--   <lightning-card title="Parent">
+        <c-component-practice></c-component-prac  tice>
+        <lightning-button label="parent button" class="p1"></lightning-button>
+    </lightning-card> -->
+   <!--  <lightning-card title="Parent">
+        <lightning-button label="Recieve" onclick={recieveData}></lightning-button>
+        <lightning-button label="unsubscribe" onclick={unSub}></lightning-button>
+    </lightning-card> -->
+
+    <lightning-card>
+        <lightning-button label="Send Parent" onclick={sendDataParent} ></lightning-button>
+        <lightning-button label="Recieve mc" onclick={recieveData}></lightning-button>
+        <lightning-button label="unsub" onclick={unsubButton}></lightning-button>
+        <lightning-button label="release context" onclick={releaseContext}></lightning-button>
+    </lightning-card>
+</template>

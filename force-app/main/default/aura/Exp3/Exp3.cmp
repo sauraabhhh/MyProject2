@@ -1,0 +1,34 @@
+<aura:component controller="AcctCreate">
+    <aura:attribute name="acc" type="Account" default="{sObjectType:'Account'}"/> 
+    <lightning:card iconName="standard:account">
+        <aura:set attribute="actions" >
+            <c:Pratice/>
+        </aura:set>
+
+        <aura:set attribute="title">
+            <b>Create new Account</b>
+                <lightning:buttonMenu  class="menuItem" iconSize="medium" alternativeText="MenuDropdown" menuAlignment="auto" variant="bare">
+                    <lightning:menuItem value="check" label="Check"></lightning:menuItem>
+                    <lightning:menuItem value="bottom" label="Bottom"></lightning:menuItem>
+                </lightning:buttonMenu>
+        </aura:set>
+
+        <lightning:input type="text" label="Account Name"  value="{!v.acc.Name}"/>
+        <lightning:input type="Phone" label="Account Phone" value="{!v.acc.Phone}"/>
+        <lightning:input type="Phone" label="Account fax" value="{!v.acc.Fax}"/>
+        <lightning:button label="Create" variant="neutral" onclick="{!c.onClickCreate}"/>
+    </lightning:card>
+
+
+    <aura:attribute name="con" type="Contact[]"/>
+    <aura:attribute name="column" type="list"/>
+    <lightning:card iconName="standard:contact" title="Contacts present">
+        <aura:set attribute="actions">
+            <lightning:button label="Get Contacts" onclick="{!c.showData}"/>
+        </aura:set>
+        <lightning:datatable keyField="id" data="{!v.con}" columns="{!v.column}">
+        </lightning:datatable>
+    </lightning:card>
+</aura:component>
+
+

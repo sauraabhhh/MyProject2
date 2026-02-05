@@ -1,0 +1,12 @@
+<aura:component>
+    <lightning:button variant="neutral" label="Follow" iconName="utility:add"></lightning:button> 
+    <lightning:buttonGroup>
+        <lightning:button  label="New Contact"></lightning:button> 
+        <lightning:button  label="New Case"></lightning:button>
+        <lightning:button  label="New Note"></lightning:button>
+        <lightning:buttonMenu alternativeText="Menu" menuAlignment="auto">
+            <lightning:menuItem label="Programing" value="C++"></lightning:menuItem>
+            <lightning:menuItem label="Designing" value="UI/UX"></lightning:menuItem>
+        </lightning:buttonMenu>
+    </lightning:buttonGroup>
+</aura:component>

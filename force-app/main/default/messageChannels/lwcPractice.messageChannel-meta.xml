@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningMessageChannel xmlns="http://soap.sforce.com/2006/04/metadata">
+    <masterLabel>sibling events</masterLabel>
+    <description>shares data to its sibling </description>
+    <isExposed>false</isExposed>
+    <lightningMessageFields>
+        <fieldName>FirstName</fieldName>
+        <description>the first name of the individual</description>
+    </lightningMessageFields>
+    <lightningMessageFields>
+        <fieldName>LastName</fieldName>
+        <description>the last name of the indivitual</description>
+    </lightningMessageFields>
+</LightningMessageChannel>

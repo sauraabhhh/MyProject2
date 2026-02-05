@@ -1,0 +1,68 @@
+<aura:component controller="CreateAcc">
+    <aura:handler name="init" value="{!this}" action="{!c.initialize}"></aura:handler>
+    <lightning:card iconName="standard:account" >
+       <aura:set attribute="title">
+           Account<br/>
+           <b>Burlingtn textiles </b>
+            <lightning:buttonIcon variant="bare" iconName="utility:hierarchy" alternativeText="Hierearchy"></lightning:buttonIcon>
+        </aura:set>
+        <aura:set attribute="actions">
+            <c:Pratice/>
+        </aura:set>      
+    </lightning:card>
+
+    <aura:attribute name="fullName" type="String"/>
+    <aura:attribute name="caste" default="General" type="String" required="true"/>
+    <aura:attribute name="Num1" type="Integer"/>
+    <aura:attribute name="Num2" type="Integer"/>
+    <aura:attribute name="Result" type="Integer"/>
+    <lightning:card>
+        Name :{!v.fullName}<br/>
+        Caste :{!v.caste}
+        <aura:set attribute="actions">
+        <lightning:button label="Show" variant="Success" onclick="{!c.showData}"/>
+        <br/>
+        <lightning:button label="Clear" variant="Destructive" onclick="{!c.clearData}"/>
+        </aura:set>
+        <br/>1
+        <br/>
+        <lightning:input label="Enter num1" placeholder="enter here" type="number" value="{!v.Num1}" maxlength="20"/>
+        <lightning:input label="Enter num2" type="number" value="{!v.Num2}"/>
+        <br/>
+        Result : {!v.Result}
+        <br/>
+        <lightning:button label="Multiple" variant="bare" onclick="{!c.mul}"/>
+        <br/>
+        <br/>
+        <br/>
+    </lightning:card>
+    <aura:attribute name="templateList" type="List"/>
+    <aura:attribute name="paste" type="String" default="'initial"/>
+    <lightning:card>
+        <lightning:select value="" name="selection" label="select template">
+            <option value="" selected="true" disabled="true">select a template...</option>
+            <aura:iteration var="temp" items="{!v.templateList}">   
+                <option value="{!temp}">{!temp}</option>
+        </aura:iteration>
+        </lightning:select>
+        <lightning:button label="Submit" aura:id="button1" onclick="{!c.doSomething}"/>
+        <br/>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{!v.paste}
+    </lightning:card>
+    <br/>
+    <br/>
+    <br/>
+    <br/>
+    <br/>
+    <br/>
+    <lightning:card title="Create a new Account" iconName="standard:account" footer="this is the footer">
+        <aura:set attribute="actions">
+            <c:Pratice/>
+        </aura:set> 
+        <lightning:input aura:id="Name" label="Account Name" type="text" placeholder="enter acc name" />
+        <lightning:input aura:id="Phone" label="'Phone number" type="Phone"/>
+        <lightning:input aura:id="Description" label="Description" type="Description"/>
+        <br/>
+        <lightning:button label="Create Account" onclick="{!c.createAccount}" variant="brand"/>
+    </lightning:card>
+</aura:component>

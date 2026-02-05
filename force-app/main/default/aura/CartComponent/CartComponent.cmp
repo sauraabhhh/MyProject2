@@ -1,0 +1,13 @@
+<aura:component>
+    <aura:attribute name="cartList" type="Account[]"/>
+    <lightning:card>
+        <lightning:layout>
+            <aura:iteration items="{!v.cartList}" var="item">
+                <lightning:layoutItem size="4">
+                    <p>Account name: {!item.Name}</p>
+                    <p>Account phone: {!item.Phone}</p>
+                </lightning:layoutItem>
+            </aura:iteration>
+        </lightning:layout>            
+    </lightning:card>
+</aura:component>

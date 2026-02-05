@@ -1,0 +1,15 @@
+<aura:component controller="AcctCreate">
+    <aura:attribute name="record" type="Account" default="{sObjectType:'Account'}"/>
+    <aura:registerEvent name="eventHandler" type="c:EventForComponentEvent"/>
+    <lightning:card iconName="standard:account">
+        <aura:set attribute="title">
+            <b>Create an account</b>
+        </aura:set>
+        <lightning:input label="Account Name" name="firstName" type="text" value="{!v.record.Name}"/>
+        <lightning:input label="Phone" name="phone" type="phone" value="{!v.record.Phone}"/>
+        <lightning:input label="Industry" name="industry" type="text" value="{!v.record.Industry}"/>
+        <aura:set attribute="footer">
+            <lightning:button label="Submit" name="submit" onclick="{!c.fireEvent}"/>
+        </aura:set>
+    </lightning:card>
+</aura:component>

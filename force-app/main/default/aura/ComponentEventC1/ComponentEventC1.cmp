@@ -1,0 +1,9 @@
+<aura:component controller="AcctCreate">
+    <aura:attribute name="colms" type="String[]"/>
+    <aura:attribute name="accountRecs" type="Account[]"/> 
+    <c:ComponentEventC2/>
+    <aura:handler name="eventHandler" event="c:EventForComponentEvent" action="{!c.insertRecord}"/>
+    <lightning:card>
+        <lightning:datatable columns="{!v.colms}" data="{!v.accountRecs}" keyField="id"/>
+    </lightning:card>
+</aura:component>

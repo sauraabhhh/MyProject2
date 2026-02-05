@@ -1,0 +1,15 @@
+<template>
+    <template lwc:if={compoennetVisible}>
+        <div class="slds-notify slds-notify_alert slds-alert_warning" role="alert">
+            <span class="slds-assistive-text">warning</span>
+            <span class="slds-icon_container slds-icon-utility-warning slds-m-right_x-small" title="Description of icon when needed">
+                 <lightning-button-icon icon-name="utility:warning"  title="waring" variant="bare" size="large"></lightning-button-icon>
+            </span>
+            <h2>Data has been updated please refresh</h2>
+            <div class="slds-notify__close">
+                <lightning-button-icon icon-name="utility:refresh"  title="refresh" onclick={performRefresh}></lightning-button-icon>
+                <lightning-button-icon icon-name="utility:warning"  title="unsbcribe" onclick={unsub}></lightning-button-icon>
+            </div>
+        </div>
+    </template>
+</template>

@@ -1,0 +1,6 @@
+<aura:component implements="c:inheritenceMethod">
+    <aura:attribute name="ball" type="String"/>
+    <b>
+        {!v.ball}
+    </b>
+</aura:component>

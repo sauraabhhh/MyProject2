@@ -1,0 +1,14 @@
+<aura:component>
+    <aura:attribute name="accName" type="String"/>
+    <aura:attribute name="accPhone" type="String"/>
+    <aura:attribute name="accFax" type="String"/>
+    <lightning:card iconName="standard:account" title="Create an Account">
+        <lightning:input label="Account Name" value="{!v.accName}"/>
+        <lightning:input label="Phone" value="{!v.accPhone}"/>
+        <lightning:input label="Fax" value="{!v.accFax}"/>
+        <aura:set attribute="actions">
+            <lightning:button label="Submit" onclick="{!c.showDetails}"/>
+        </aura:set>
+        <c:ChildComponent aura:id="childCmp"/>
+    </lightning:card>
+</aura:component>

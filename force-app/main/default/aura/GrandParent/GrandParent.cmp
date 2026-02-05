@@ -1,0 +1,8 @@
+<aura:component>
+    <aura:attribute name="acc" type="String"/>
+    <lightning:input label="Account Name" value="{!v.acc}"/>
+    <lightning:button label="submit" onclick="{!c.showDetails}"/>
+    <lightning:card>
+        <c:Parent aura:id="p"/>
+    </lightning:card>
+</aura:component>

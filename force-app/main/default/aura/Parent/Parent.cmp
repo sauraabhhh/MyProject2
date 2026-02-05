@@ -1,0 +1,10 @@
+<aura:component implements="c:inheritenceMethod">
+    <aura:attribute name="disPar" type="String"/>
+    <lightning:card>
+        <p>
+            <b>{!v.disPar}</b>
+        </p>
+        <lightning:button label="save" onclick="{!c.dis}"/>
+    </lightning:card>
+    <c:grandChild aura:id="c"/>
+</aura:component>

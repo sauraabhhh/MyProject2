@@ -1,0 +1,16 @@
+<template>
+    <h1>Vivid & Electric</h1>
+     <lightning-button label="same button" onclick={clickSame}></lightning-button>
+    <template for:each={items} for:item="item">
+        <p key={item.Id}>{item.Name}</p>
+    </template>
+    <template lwc:if={check}>
+        <p>if executed</p>
+    </template>
+    <template lwc:elseif={checking}>
+        <p>else if execeuted</p>
+    </template>
+    <template lwc:else>
+        <p>else executed</p>
+    </template>
+</template>

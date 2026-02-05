@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningMessageChannel xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>new message channel for practice</description>
+    <isExposed>false</isExposed>
+    <masterLabel>new saurabh channel</masterLabel>
+    <lightningMessageFields>
+        <description>Name of the customer</description>
+        <fieldName>CustomerName</fieldName>
+    </lightningMessageFields>
+    <lightningMessageFields>
+        <description>Id of the customer</description>
+        <fieldName>CustomerId</fieldName>
+    </lightningMessageFields>
+</LightningMessageChannel>    

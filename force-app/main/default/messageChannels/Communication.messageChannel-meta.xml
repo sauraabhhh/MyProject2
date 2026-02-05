@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LightningMessageChannel xmlns="http://soap.sforce.com/2006/04/metadata">
+    <masterLabel>Communication</masterLabel>
+    <isExposed>false</isExposed>
+    <description>practice communication</description>
+    <lightningMessageFields>
+        <fieldName>Name</fieldName>
+        <description>Name part of data</description>
+    </lightningMessageFields>
+    <lightningMessageFields>
+        <fieldName>Age</fieldName>
+        <description>Age part of Data</description>
+    </lightningMessageFields>
+</LightningMessageChannel>
